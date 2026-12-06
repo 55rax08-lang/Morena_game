@@ -1,0 +1,516 @@
+fileFormatVersion: 2
+guid: ed1dc7d5a18a0434481594ad410e758a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1455575384238718995
+    second: probivatel_0
+  - first:
+      213: 4350815677797423204
+    second: probivatel_1
+  - first:
+      213: 6232142882341907147
+    second: probivatel_2
+  - first:
+      213: 1099655485332941363
+    second: probivatel_3
+  - first:
+      213: -8501006474955493696
+    second: probivatel_4
+  - first:
+      213: 4100917867490168872
+    second: probivatel_5
+  - first:
+      213: -4828130531807498764
+    second: probivatel_6
+  - first:
+      213: -8256137489631556295
+    second: probivatel_7
+  - first:
+      213: 1651274746270465773
+    second: probivatel_8
+  - first:
+      213: -5574133721582145690
+    second: probivatel_9
+  - first:
+      213: 7661804360959296326
+    second: probivatel_10
+  - first:
+      213: -8429898152240685014
+    second: probivatel_11
+  - first:
+      213: -2993477846779365283
+    second: probivatel_12
+  - first:
+      213: 2065867642690631272
+    second: probivatel_13
+  - first:
+      213: 8449460056436816744
+    second: probivatel_14
+  - first:
+      213: 4679004123925067776
+    second: probivatel_15
+  - first:
+      213: -5468417456133532037
+    second: probivatel_16
+  - first:
+      213: 4445130661353046077
+    second: probivatel_17
+  - first:
+      213: 5997601477056395212
+    second: probivatel_18
+  - first:
+      213: 1899901607742305228
+    second: probivatel_19
+  - first:
+      213: 4866146195343796562
+    second: probivatel_20
+  - first:
+      213: 3198701702414295458
+    second: probivatel_21
+  - first:
+      213: 1717349158477807817
+    second: probivatel_22
+  - first:
+      213: 5701752208136446141
+    second: probivatel_23
+  - first:
+      213: -8890711560304886900
+    second: probivatel_24
+  - first:
+      213: -8397313081046410406
+    second: probivatel_25
+  - first:
+      213: 2989169365228330751
+    second: probivatel_26
+  - first:
+      213: 6971993351799860888
+    second: probivatel_27
+  - first:
+      213: -8961538715205655454
+    second: probivatel_28
+  - first:
+      213: 1458776295435200891
+    second: probivatel_29
+  - first:
+      213: 3498231439665431323
+    second: probivatel_30
+  - first:
+      213: -6255274625431633252
+    second: probivatel_31
+  - first:
+      213: 7831449238274030284
+    second: probivatel_32
+  - first:
+      213: -8114937611726681539
+    second: probivatel_33
+  - first:
+      213: 4970673006743948749
+    second: probivatel_34
+  - first:
+      213: -8915601136631561924
+    second: probivatel_35
+  - first:
+      213: 7968411241888769294
+    second: probivatel_36
+  - first:
+      213: 2069780941650793545
+    second: probivatel_37
+  - first:
+      213: 7203590768809402273
+    second: probivatel_38
+  - first:
+      213: 757591222754666503
+    second: probivatel_39
+  - first:
+      213: 8335873054088800749
+    second: probivatel_40
+  - first:
+      213: -1364284320883212834
+    second: probivatel_41
+  - first:
+      213: -6465286611497246048
+    second: probivatel_42
+  - first:
+      213: 6673381210405787091
+    second: probivatel_43
+  - first:
+      213: 734167230302729998
+    second: idle_down
+  - first:
+      213: -3979449027710172578
+    second: idle_up
+  - first:
+      213: -107323301745484510
+    second: idle_right
+  - first:
+      213: -549238694182217024
+    second: idle_left
+  - first:
+      213: 8118235592415202818
+    second: attack_down
+  - first:
+      213: -630393309082236591
+    second: attack_up
+  - first:
+      213: 6323518436175033066
+    second: attack_right
+  - first:
+      213: 8284385218647127146
+    second: attack_left
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 247.86
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 363
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e073de7c439403a00800000000000000
+      internalID: 734167230302729998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_up
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 363
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52cf8d713826c8c0800000000000000
+      internalID: -3979449027710172578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_right
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 363
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d96539606b28ef0800000000000000
+      internalID: -107323301745484510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_left
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 363
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca9e505156b068f0800000000000000
+      internalID: -549238694182217024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e47d05244c9a070800000000000000
+      internalID: 8118235592415202818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_up
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 0
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159ce5710a46047f0800000000000000
+      internalID: -630393309082236591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_right
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 0
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2b8d6a386a1c750800000000000000
+      internalID: 6323518436175033066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_left
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 0
+        width: 331
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6475fbb67c08f270800000000000000
+      internalID: 8284385218647127146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      attack_down: 8118235592415202818
+      attack_left: 8284385218647127146
+      attack_right: 6323518436175033066
+      attack_up: -630393309082236591
+      idle_down: 734167230302729998
+      idle_left: -549238694182217024
+      idle_right: -107323301745484510
+      idle_up: -3979449027710172578
+      probivatel_0: 1455575384238718995
+      probivatel_1: 4350815677797423204
+      probivatel_10: 7661804360959296326
+      probivatel_11: -8429898152240685014
+      probivatel_12: -2993477846779365283
+      probivatel_13: 2065867642690631272
+      probivatel_14: 8449460056436816744
+      probivatel_15: 4679004123925067776
+      probivatel_16: -5468417456133532037
+      probivatel_17: 4445130661353046077
+      probivatel_18: 5997601477056395212
+      probivatel_19: 1899901607742305228
+      probivatel_2: 6232142882341907147
+      probivatel_20: 4866146195343796562
+      probivatel_21: 3198701702414295458
+      probivatel_22: 1717349158477807817
+      probivatel_23: 5701752208136446141
+      probivatel_24: -8890711560304886900
+      probivatel_25: -8397313081046410406
+      probivatel_26: 2989169365228330751
+      probivatel_27: 6971993351799860888
+      probivatel_28: -8961538715205655454
+      probivatel_29: 1458776295435200891
+      probivatel_3: 1099655485332941363
+      probivatel_30: 3498231439665431323
+      probivatel_31: -6255274625431633252
+      probivatel_32: 7831449238274030284
+      probivatel_33: -8114937611726681539
+      probivatel_34: 4970673006743948749
+      probivatel_35: -8915601136631561924
+      probivatel_36: 7968411241888769294
+      probivatel_37: 2069780941650793545
+      probivatel_38: 7203590768809402273
+      probivatel_39: 757591222754666503
+      probivatel_4: -8501006474955493696
+      probivatel_40: 8335873054088800749
+      probivatel_41: -1364284320883212834
+      probivatel_42: -6465286611497246048
+      probivatel_43: 6673381210405787091
+      probivatel_5: 4100917867490168872
+      probivatel_6: -4828130531807498764
+      probivatel_7: -8256137489631556295
+      probivatel_8: 1651274746270465773
+      probivatel_9: -5574133721582145690
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

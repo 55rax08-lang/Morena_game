@@ -1,0 +1,420 @@
+fileFormatVersion: 2
+guid: 89ed8d88f0745034c8bae5a465f58d45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -662975117664835106
+    second: vrag_zamorozsik_0
+  - first:
+      213: -4554362466368964405
+    second: vrag_zamorozsik_1
+  - first:
+      213: -1913732906225238125
+    second: vrag_zamorozsik_2
+  - first:
+      213: -3861680926832358190
+    second: vrag_zamorozsik_3
+  - first:
+      213: 362277481195137632
+    second: vrag_zamorozsik_4
+  - first:
+      213: -4282591222460432224
+    second: vrag_zamorozsik_5
+  - first:
+      213: 8301508093709440591
+    second: vrag_zamorozsik_6
+  - first:
+      213: 8713808651826689109
+    second: vrag_zamorozsik_7
+  - first:
+      213: 6718051607584786239
+    second: vrag_zamorozsik_8
+  - first:
+      213: 340751954710077177
+    second: vrag_zamorozsik_9
+  - first:
+      213: -812446543128923766
+    second: vrag_zamorozsik_10
+  - first:
+      213: 444024917227608532
+    second: vrag_zamorozsik_11
+  - first:
+      213: -6110079831438273753
+    second: vrag_zamorozsik_12
+  - first:
+      213: 5467887744754322114
+    second: vrag_zamorozsik_13
+  - first:
+      213: -8990759019488793102
+    second: vrag_zamorozsik_14
+  - first:
+      213: -4253648941900113792
+    second: vrag_zamorozsik_15
+  - first:
+      213: -5694347595305399767
+    second: vrag_zamorozsik_16
+  - first:
+      213: 8931398015222520080
+    second: vrag_zamorozsik_17
+  - first:
+      213: -4153951287494484686
+    second: vrag_zamorozsik_18
+  - first:
+      213: 6819457618824211151
+    second: vrag_zamorozsik_19
+  - first:
+      213: 734167230302729998
+    second: idle_down
+  - first:
+      213: -3979449027710172578
+    second: idle_up
+  - first:
+      213: -107323301745484510
+    second: idle_right
+  - first:
+      213: -549238694182217024
+    second: idle_left
+  - first:
+      213: 8118235592415202818
+    second: attack_down
+  - first:
+      213: -630393309082236591
+    second: attack_up
+  - first:
+      213: 6323518436175033066
+    second: attack_right
+  - first:
+      213: 8284385218647127146
+    second: attack_left
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 157.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cd2eec8e0e84224f8fb6ce0740c2c35
+      internalID: 734167230302729998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_up
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 320
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4146335ec4f0734aaa70495ce97c80a
+      internalID: -3979449027710172578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_right
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 320
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f9632a1a6c3434b9780495f917b9df
+      internalID: -107323301745484510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_left
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 320
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c8efc86a322fb49be5d4865bb8f444
+      internalID: -549238694182217024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08b357d1949d2884dac07a58dcfa2a10
+      internalID: 8118235592415202818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_up
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb2c23f918a5f3544b740b73acb77dcb
+      internalID: -630393309082236591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_right
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 0
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe84750729e3f74185dd9ad3284f9d5
+      internalID: 6323518436175033066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_left
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 0
+        width: 298
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1436235e7fe1a54a84bd3b88aca4413
+      internalID: 8284385218647127146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cca66b4b9bacbe14092ccad7e2d46171
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      attack_down: 8118235592415202818
+      attack_left: 8284385218647127146
+      attack_right: 6323518436175033066
+      attack_up: -630393309082236591
+      idle_down: 734167230302729998
+      idle_left: -549238694182217024
+      idle_right: -107323301745484510
+      idle_up: -3979449027710172578
+      vrag_zamorozsik_0: -662975117664835106
+      vrag_zamorozsik_1: -4554362466368964405
+      vrag_zamorozsik_10: -812446543128923766
+      vrag_zamorozsik_11: 444024917227608532
+      vrag_zamorozsik_12: -6110079831438273753
+      vrag_zamorozsik_13: 5467887744754322114
+      vrag_zamorozsik_14: -8990759019488793102
+      vrag_zamorozsik_15: -4253648941900113792
+      vrag_zamorozsik_16: -5694347595305399767
+      vrag_zamorozsik_17: 8931398015222520080
+      vrag_zamorozsik_18: -4153951287494484686
+      vrag_zamorozsik_19: 6819457618824211151
+      vrag_zamorozsik_2: -1913732906225238125
+      vrag_zamorozsik_3: -3861680926832358190
+      vrag_zamorozsik_4: 362277481195137632
+      vrag_zamorozsik_5: -4282591222460432224
+      vrag_zamorozsik_6: 8301508093709440591
+      vrag_zamorozsik_7: 8713808651826689109
+      vrag_zamorozsik_8: 6718051607584786239
+      vrag_zamorozsik_9: 340751954710077177
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

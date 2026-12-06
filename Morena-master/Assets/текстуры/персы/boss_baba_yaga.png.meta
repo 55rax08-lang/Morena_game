@@ -1,0 +1,608 @@
+fileFormatVersion: 2
+guid: 755328e056ebbd64295ee3a804d53e55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 287920988056176090
+    second: boss_baba_yaga_0
+  - first:
+      213: -203951162262417969
+    second: boss_baba_yaga_1
+  - first:
+      213: -3341714792891854030
+    second: boss_baba_yaga_2
+  - first:
+      213: -7679938834691305758
+    second: boss_baba_yaga_3
+  - first:
+      213: 3564062077886847669
+    second: boss_baba_yaga_4
+  - first:
+      213: 1250750520948844859
+    second: boss_baba_yaga_5
+  - first:
+      213: 2184675324929890817
+    second: boss_baba_yaga_6
+  - first:
+      213: -1437736948190614900
+    second: boss_baba_yaga_7
+  - first:
+      213: 2688531994681507526
+    second: boss_baba_yaga_8
+  - first:
+      213: 3506461451642498960
+    second: boss_baba_yaga_9
+  - first:
+      213: 378053934252650680
+    second: boss_baba_yaga_10
+  - first:
+      213: 9128075899033641456
+    second: boss_baba_yaga_11
+  - first:
+      213: -5232271914791611825
+    second: boss_baba_yaga_12
+  - first:
+      213: 7083126423794364567
+    second: boss_baba_yaga_13
+  - first:
+      213: 4003530579631383785
+    second: boss_baba_yaga_14
+  - first:
+      213: -1219637715999375665
+    second: boss_baba_yaga_15
+  - first:
+      213: -6893980643539108214
+    second: boss_baba_yaga_16
+  - first:
+      213: 4248730998386594201
+    second: boss_baba_yaga_17
+  - first:
+      213: 1213468869744746706
+    second: boss_baba_yaga_18
+  - first:
+      213: 1549861093815949829
+    second: boss_baba_yaga_19
+  - first:
+      213: 1104770541077996352
+    second: boss_baba_yaga_20
+  - first:
+      213: 8452397498988201752
+    second: boss_baba_yaga_21
+  - first:
+      213: -414059809127992252
+    second: boss_baba_yaga_22
+  - first:
+      213: -8666869402565565288
+    second: boss_baba_yaga_23
+  - first:
+      213: 1220552612814921456
+    second: boss_baba_yaga_24
+  - first:
+      213: -7682430584268912372
+    second: boss_baba_yaga_25
+  - first:
+      213: 4848967054836031568
+    second: boss_baba_yaga_26
+  - first:
+      213: -8604306798371006113
+    second: boss_baba_yaga_27
+  - first:
+      213: 6423779783640839662
+    second: boss_baba_yaga_28
+  - first:
+      213: 2059072721896718924
+    second: boss_baba_yaga_29
+  - first:
+      213: -6907800222446664385
+    second: boss_baba_yaga_30
+  - first:
+      213: 3657461438572480907
+    second: boss_baba_yaga_31
+  - first:
+      213: 1680317060608974212
+    second: boss_baba_yaga_32
+  - first:
+      213: -1947692234985232930
+    second: boss_baba_yaga_33
+  - first:
+      213: 7143920534036331178
+    second: boss_baba_yaga_34
+  - first:
+      213: -6876025191540442107
+    second: boss_baba_yaga_35
+  - first:
+      213: -6162380829689921063
+    second: boss_baba_yaga_36
+  - first:
+      213: 4937094095167331882
+    second: boss_baba_yaga_37
+  - first:
+      213: 6049579688809894202
+    second: boss_baba_yaga_38
+  - first:
+      213: 734167230302729998
+    second: idle_down
+  - first:
+      213: -3979449027710172578
+    second: idle_up
+  - first:
+      213: -107323301745484510
+    second: idle_right
+  - first:
+      213: -549238694182217024
+    second: idle_left
+  - first:
+      213: 8118235592415202818
+    second: attack_down
+  - first:
+      213: -630393309082236591
+    second: attack_up
+  - first:
+      213: 6323518436175033066
+    second: attack_right
+  - first:
+      213: 8284385218647127146
+    second: attack_left
+  - first:
+      213: 1826435285958538685
+    second: idle_right_0
+  - first:
+      213: 6179533113006291798
+    second: idle_right_1
+  - first:
+      213: 9140360626043412854
+    second: idle_right_2
+  - first:
+      213: 7695274298298069472
+    second: idle_left_0
+  - first:
+      213: 5823185275439929397
+    second: idle_left_1
+  - first:
+      213: 4391691333218209954
+    second: idle_left_2
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 168.82
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4702e8b80ce13ab48b8325db7a0b6de0
+      internalID: 734167230302729998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_up
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 640
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96b1ec52159120541a55158198ca41a5
+      internalID: -3979449027710172578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_right_0
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 640
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48cfcce6c7f2df746ba9f65a53cbc777
+      internalID: 1826435285958538685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_right_1
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 640
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47cbd89fadcbb0042b896801704d11fe
+      internalID: 6179533113006291798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_right_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d38dc3464a7694aa73fb055f3620e3
+      internalID: 9140360626043412854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_left_0
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 320
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f92be57ee5f810345b1751ee7b710623
+      internalID: 7695274298298069472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_left_1
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 320
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b5c2bd8e47d927488e34a3d8ecc0126
+      internalID: 5823185275439929397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_left_2
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 320
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871d77494ba045d43976e0126da1f0ed
+      internalID: 4391691333218209954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d058680ad958b2478eb8211e8f0ae7b
+      internalID: 8118235592415202818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_up
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 0
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ffe5e11361e29143af2d4f36b33cfc6
+      internalID: -630393309082236591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_right
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 0
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23fcdbc02c7897640a0808af2a8dfd6d
+      internalID: 6323518436175033066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_left
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 0
+        width: 382
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 436bde5bdc9012140889c998e4dae829
+      internalID: 8284385218647127146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 11f318ffa89acd84f885579a649f720a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      attack_down: 8118235592415202818
+      attack_left: 8284385218647127146
+      attack_right: 6323518436175033066
+      attack_up: -630393309082236591
+      boss_baba_yaga_0: 287920988056176090
+      boss_baba_yaga_1: -203951162262417969
+      boss_baba_yaga_10: 378053934252650680
+      boss_baba_yaga_11: 9128075899033641456
+      boss_baba_yaga_12: -5232271914791611825
+      boss_baba_yaga_13: 7083126423794364567
+      boss_baba_yaga_14: 4003530579631383785
+      boss_baba_yaga_15: -1219637715999375665
+      boss_baba_yaga_16: -6893980643539108214
+      boss_baba_yaga_17: 4248730998386594201
+      boss_baba_yaga_18: 1213468869744746706
+      boss_baba_yaga_19: 1549861093815949829
+      boss_baba_yaga_2: -3341714792891854030
+      boss_baba_yaga_20: 1104770541077996352
+      boss_baba_yaga_21: 8452397498988201752
+      boss_baba_yaga_22: -414059809127992252
+      boss_baba_yaga_23: -8666869402565565288
+      boss_baba_yaga_24: 1220552612814921456
+      boss_baba_yaga_25: -7682430584268912372
+      boss_baba_yaga_26: 4848967054836031568
+      boss_baba_yaga_27: -8604306798371006113
+      boss_baba_yaga_28: 6423779783640839662
+      boss_baba_yaga_29: 2059072721896718924
+      boss_baba_yaga_3: -7679938834691305758
+      boss_baba_yaga_30: -6907800222446664385
+      boss_baba_yaga_31: 3657461438572480907
+      boss_baba_yaga_32: 1680317060608974212
+      boss_baba_yaga_33: -1947692234985232930
+      boss_baba_yaga_34: 7143920534036331178
+      boss_baba_yaga_35: -6876025191540442107
+      boss_baba_yaga_36: -6162380829689921063
+      boss_baba_yaga_37: 4937094095167331882
+      boss_baba_yaga_38: 6049579688809894202
+      boss_baba_yaga_4: 3564062077886847669
+      boss_baba_yaga_5: 1250750520948844859
+      boss_baba_yaga_6: 2184675324929890817
+      boss_baba_yaga_7: -1437736948190614900
+      boss_baba_yaga_8: 2688531994681507526
+      boss_baba_yaga_9: 3506461451642498960
+      idle_down: 734167230302729998
+      idle_left: -549238694182217024
+      idle_left_0: 7695274298298069472
+      idle_left_1: 5823185275439929397
+      idle_left_2: 4391691333218209954
+      idle_right: -107323301745484510
+      idle_right_0: 1826435285958538685
+      idle_right_1: 6179533113006291798
+      idle_right_2: 9140360626043412854
+      idle_up: -3979449027710172578
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

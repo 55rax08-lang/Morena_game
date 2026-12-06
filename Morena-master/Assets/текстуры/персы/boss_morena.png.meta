@@ -1,0 +1,544 @@
+fileFormatVersion: 2
+guid: 8b98cdbf4e1659e4981f1990986041aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6706074225656072587
+    second: boss_morena_0
+  - first:
+      213: -5712987027099850337
+    second: boss_morena_1
+  - first:
+      213: -640211117325900460
+    second: boss_morena_2
+  - first:
+      213: 1940867556734531331
+    second: boss_morena_3
+  - first:
+      213: 952676586671200141
+    second: boss_morena_4
+  - first:
+      213: -6812190032160089669
+    second: boss_morena_5
+  - first:
+      213: -2693057776646638923
+    second: boss_morena_6
+  - first:
+      213: -1014393985903391289
+    second: boss_morena_7
+  - first:
+      213: -898989250218143061
+    second: boss_morena_8
+  - first:
+      213: 6810123694861499932
+    second: boss_morena_9
+  - first:
+      213: -6863885195611255662
+    second: boss_morena_10
+  - first:
+      213: -7092852657659942078
+    second: boss_morena_11
+  - first:
+      213: 110589981586847008
+    second: boss_morena_12
+  - first:
+      213: -5259481143867894541
+    second: boss_morena_13
+  - first:
+      213: -5348602148294868626
+    second: boss_morena_14
+  - first:
+      213: -1859384917236440971
+    second: boss_morena_15
+  - first:
+      213: -581657128406068830
+    second: boss_morena_16
+  - first:
+      213: -5583084668084428156
+    second: boss_morena_17
+  - first:
+      213: -8145672393283160217
+    second: boss_morena_18
+  - first:
+      213: 15733752030680479
+    second: boss_morena_19
+  - first:
+      213: -2520272465345468254
+    second: boss_morena_20
+  - first:
+      213: 8570493868850348150
+    second: boss_morena_21
+  - first:
+      213: -7688451874103209997
+    second: boss_morena_22
+  - first:
+      213: -7038582869389980250
+    second: boss_morena_23
+  - first:
+      213: 5435103258865772958
+    second: boss_morena_24
+  - first:
+      213: -1740312886416160576
+    second: boss_morena_25
+  - first:
+      213: 8239811485699910959
+    second: boss_morena_26
+  - first:
+      213: 5029816594574159234
+    second: boss_morena_27
+  - first:
+      213: -404692097468441331
+    second: boss_morena_28
+  - first:
+      213: -2168824265890045639
+    second: boss_morena_29
+  - first:
+      213: -7984319529246430725
+    second: boss_morena_30
+  - first:
+      213: -7953370043478180554
+    second: boss_morena_31
+  - first:
+      213: -2929041751352030694
+    second: boss_morena_32
+  - first:
+      213: -8062300988140782984
+    second: boss_morena_33
+  - first:
+      213: -2642879551764903
+    second: boss_morena_34
+  - first:
+      213: -5214164731263501582
+    second: boss_morena_35
+  - first:
+      213: 3631042203721758044
+    second: boss_morena_36
+  - first:
+      213: 4947149499944507463
+    second: boss_morena_37
+  - first:
+      213: -6595921389112946918
+    second: boss_morena_38
+  - first:
+      213: 3187388631514297928
+    second: boss_morena_39
+  - first:
+      213: -4894957207863403902
+    second: boss_morena_40
+  - first:
+      213: -7047478085204222159
+    second: boss_morena_41
+  - first:
+      213: -56624389472415337
+    second: boss_morena_42
+  - first:
+      213: -7707991029136205955
+    second: boss_morena_43
+  - first:
+      213: 5255883436931903372
+    second: boss_morena_44
+  - first:
+      213: -373109855053382512
+    second: boss_morena_45
+  - first:
+      213: 2283122404278936290
+    second: boss_morena_46
+  - first:
+      213: 8704698823970246214
+    second: boss_morena_47
+  - first:
+      213: -1868821016271141852
+    second: boss_morena_48
+  - first:
+      213: -4175309273992722826
+    second: boss_morena_49
+  - first:
+      213: -2178197260121431928
+    second: boss_morena_50
+  - first:
+      213: 734167230302729998
+    second: idle_down
+  - first:
+      213: -3979449027710172578
+    second: idle_up
+  - first:
+      213: -107323301745484510
+    second: idle_right
+  - first:
+      213: -549238694182217024
+    second: idle_left
+  - first:
+      213: 8118235592415202818
+    second: attack_down
+  - first:
+      213: -630393309082236591
+    second: attack_up
+  - first:
+      213: 6323518436175033066
+    second: attack_right
+  - first:
+      213: 8284385218647127146
+    second: attack_left
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 146
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: idle_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fd2333d0a2cd974193b4f9ffd76c974
+      internalID: 734167230302729998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_up
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 330
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aabc06d0646243449813b8e0355b51d
+      internalID: -3979449027710172578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_right
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 330
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22c7b19f34adb7741b46e1fc48faf3ef
+      internalID: -107323301745484510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle_left
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 330
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b79519c2ee2a146b9bb9f175fca962
+      internalID: -549238694182217024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_down
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0dcbee9354f5d2458463853caa5a451
+      internalID: 8118235592415202818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_up
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0b56e3aacb02f47b6b205d0de09eba
+      internalID: -630393309082236591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_right
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 0
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f5ab85878830f4e9dbc0a9e677452b
+      internalID: 6323518436175033066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: attack_left
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 0
+        width: 289
+        height: 330
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a467c63c8e3f094b8f0e40e8fdab82a
+      internalID: 8284385218647127146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a52dc32cf73d64c4986070eeccf31ce0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      attack_down: 8118235592415202818
+      attack_left: 8284385218647127146
+      attack_right: 6323518436175033066
+      attack_up: -630393309082236591
+      boss_morena_0: 6706074225656072587
+      boss_morena_1: -5712987027099850337
+      boss_morena_10: -6863885195611255662
+      boss_morena_11: -7092852657659942078
+      boss_morena_12: 110589981586847008
+      boss_morena_13: -5259481143867894541
+      boss_morena_14: -5348602148294868626
+      boss_morena_15: -1859384917236440971
+      boss_morena_16: -581657128406068830
+      boss_morena_17: -5583084668084428156
+      boss_morena_18: -8145672393283160217
+      boss_morena_19: 15733752030680479
+      boss_morena_2: -640211117325900460
+      boss_morena_20: -2520272465345468254
+      boss_morena_21: 8570493868850348150
+      boss_morena_22: -7688451874103209997
+      boss_morena_23: -7038582869389980250
+      boss_morena_24: 5435103258865772958
+      boss_morena_25: -1740312886416160576
+      boss_morena_26: 8239811485699910959
+      boss_morena_27: 5029816594574159234
+      boss_morena_28: -404692097468441331
+      boss_morena_29: -2168824265890045639
+      boss_morena_3: 1940867556734531331
+      boss_morena_30: -7984319529246430725
+      boss_morena_31: -7953370043478180554
+      boss_morena_32: -2929041751352030694
+      boss_morena_33: -8062300988140782984
+      boss_morena_34: -2642879551764903
+      boss_morena_35: -5214164731263501582
+      boss_morena_36: 3631042203721758044
+      boss_morena_37: 4947149499944507463
+      boss_morena_38: -6595921389112946918
+      boss_morena_39: 3187388631514297928
+      boss_morena_4: 952676586671200141
+      boss_morena_40: -4894957207863403902
+      boss_morena_41: -7047478085204222159
+      boss_morena_42: -56624389472415337
+      boss_morena_43: -7707991029136205955
+      boss_morena_44: 5255883436931903372
+      boss_morena_45: -373109855053382512
+      boss_morena_46: 2283122404278936290
+      boss_morena_47: 8704698823970246214
+      boss_morena_48: -1868821016271141852
+      boss_morena_49: -4175309273992722826
+      boss_morena_5: -6812190032160089669
+      boss_morena_50: -2178197260121431928
+      boss_morena_6: -2693057776646638923
+      boss_morena_7: -1014393985903391289
+      boss_morena_8: -898989250218143061
+      boss_morena_9: 6810123694861499932
+      idle_down: 734167230302729998
+      idle_left: -549238694182217024
+      idle_right: -107323301745484510
+      idle_up: -3979449027710172578
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
